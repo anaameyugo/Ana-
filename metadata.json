@@ -1,0 +1,5 @@
+{
+  "name": "AI Virtual Try-On",
+  "description": "Upload a model and accessories to see how they look together using AI image generation.",
+  "requestFramePermissions": []
+}
